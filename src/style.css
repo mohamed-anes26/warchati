@@ -17,3 +17,12 @@
     box-shadow: none !important;
   }
 }
+.num-badge{display:inline-grid;place-items:center;min-width:28px;height:26px;padding:0 7px;border-radius:7px;background:#eef5f0;color:#1b6849;font-weight:700;font-size:11px}
+.bulk-toolbar{flex-wrap:wrap;align-items:flex-end}
+.bulk-toolbar .grow{flex:1;min-width:210px}
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-wrap svg{position:absolute;right:10px;color:#89948c;pointer-events:none}
+.search-wrap input{padding-right:32px}
+.cell-input{width:105px;padding:7px 9px;font-size:12px}
+.bulk-summary{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;background:#f4f9f5;border:1px solid #dce9df;border-radius:11px;padding:13px 16px;margin-top:14px;font-size:12px}
+.bulk-summary b{font-size:13px}
